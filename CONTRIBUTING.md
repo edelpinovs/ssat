@@ -16,7 +16,7 @@
 - [ ] Documentación actualizada (`docs/`, ADR si hubo decisión).
 
 ## Estilo
-TypeScript estricto, ESLint + Prettier (`pnpm lint`, `pnpm format`). Nombres de dominio en español (`Contribuyente`, `Declaracion`), código técnico en inglés cuando sea convención del framework.
+TypeScript estricto, oxlint + Prettier (`pnpm lint`, `pnpm format`). Nombres de dominio en español (`Contribuyente`, `Declaracion`), código técnico en inglés cuando sea convención del framework.
 
 ## Reglas normativas
 Toda regla nueva o cambio de tarifa entra por `packages/reglas/data/` con PR etiquetado `reglas` y revisado por Contaduría. Usa la plantilla de issue *Regla normativa*.
